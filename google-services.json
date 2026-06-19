@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "383148151108",
+    "project_id": "micasaestucasa-7c2fc",
+    "storage_bucket": "micasaestucasa-7c2fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383148151108:android:66f363eb104a503da4c711",
+        "android_client_info": {
+          "package_name": "com.example.micasaestucasa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG9nOUQLV_0J7gqmpOuJRuNOhS0qMFkJA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
